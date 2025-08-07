@@ -1,0 +1,1027 @@
+{
+	"info": {
+		"_postman_id": "39c064bf-1ba3-487a-90d2-2b8c4e1b7e31",
+		"name": "Clinica Veterinaria API",
+		"description": "Documentación de la API para la gestión de una clinica veterinaria.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "39103088"
+	},
+	"item": [
+		{
+			"name": "mascotas",
+			"item": [
+				{
+					"name": "editar",
+					"item": [
+						{
+							"name": "Editar una mascota",
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									},
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"id\": 1,\n  \"nombre\": \"Rocco\",\n  \"especie\": \"Perro\",\n  \"raza\": \"Sharpei\",\n  \"color\": \"Beige\",\n  \"id_duenio\": 1\n}",
+									"options": {
+										"raw": {
+											"headerFamily": "json",
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/mascotas/editar",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"mascotas",
+										"editar"
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Mascota actualizada",
+									"originalRequest": {
+										"method": "PUT",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "Accept",
+												"value": "application/json"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"id\": 1,\n  \"nombre\": \"Rocco\",\n  \"especie\": \"Perro\",\n  \"raza\": \"Sharpei\",\n  \"color\": \"Beige\",\n  \"id_duenio\": 1\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "http://localhost:8080/mascotas/editar",
+											"protocol": "http",
+											"host": [
+												"localhost"
+											],
+											"port": "8080",
+											"path": [
+												"mascotas",
+												"editar"
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"id\": 1,\n  \"nombre\": \"Rocco\",\n  \"especie\": \"Perro\",\n  \"raza\": \"Sharpei\",\n  \"color\": \"Beige\",\n  \"id_duenio\": 1\n}"
+								},
+								{
+									"name": "Mascota o dueño no encontrado",
+									"originalRequest": {
+										"method": "PUT",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"id\": 1,\n  \"nombre\": \"Rocco\",\n  \"especie\": \"Perro\",\n  \"raza\": \"Sharpei\",\n  \"color\": \"Beige\",\n  \"id_duenio\": 1\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/mascotas/editar",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"mascotas",
+												"editar"
+											]
+										}
+									},
+									"status": "Not Found",
+									"code": 404,
+									"_postman_previewlanguage": "text",
+									"header": [],
+									"cookie": [],
+									"body": null
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "crear",
+					"item": [
+						{
+							"name": "Crear una nueva mascota",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									},
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"id\": 1,\n  \"nombre\": \"Rocco\",\n  \"especie\": \"Perro\",\n  \"raza\": \"Sharpei\",\n  \"color\": \"Beige\",\n  \"id_duenio\": 1\n}",
+									"options": {
+										"raw": {
+											"headerFamily": "json",
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/mascotas/crear",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"mascotas",
+										"crear"
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Mascota creada correctamente",
+									"originalRequest": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "Accept",
+												"value": "application/json"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"id\": 1,\n  \"nombre\": \"Rocco\",\n  \"especie\": \"Perro\",\n  \"raza\": \"Sharpei\",\n  \"color\": \"Beige\",\n  \"id_duenio\": 1\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "http://localhost:8080/mascotas/crear",
+											"protocol": "http",
+											"host": [
+												"localhost"
+											],
+											"port": "8080",
+											"path": [
+												"mascotas",
+												"crear"
+											]
+										}
+									},
+									"status": "Created",
+									"code": 201,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"id\": 1,\n  \"nombre\": \"Rocco\",\n  \"especie\": \"Perro\",\n  \"raza\": \"Sharpei\",\n  \"color\": \"Beige\",\n  \"id_duenio\": 1\n}"
+								},
+								{
+									"name": "Dueño de mascota no encontrado",
+									"originalRequest": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"id\": 1,\n  \"nombre\": \"Rocco\",\n  \"especie\": \"Perro\",\n  \"raza\": \"Sharpei\",\n  \"color\": \"Beige\",\n  \"id_duenio\": 1\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/mascotas/crear",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"mascotas",
+												"crear"
+											]
+										}
+									},
+									"status": "Not Found",
+									"code": 404,
+									"_postman_previewlanguage": "text",
+									"header": [],
+									"cookie": [],
+									"body": null
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "filtrar",
+					"item": [
+						{
+							"name": "{especie}",
+							"item": [
+								{
+									"name": "{raza}",
+									"item": [
+										{
+											"name": "Filtrar mascotas por especie y raza",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Accept",
+														"value": "application/json"
+													}
+												],
+												"url": {
+													"raw": "{{baseUrl}}/mascotas/filtrar/:especie/:raza",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"mascotas",
+														"filtrar",
+														":especie",
+														":raza"
+													],
+													"variable": [
+														{
+															"key": "especie",
+															"value": "string",
+															"description": "(Required) "
+														},
+														{
+															"key": "raza",
+															"value": "string",
+															"description": "(Required) "
+														}
+													]
+												}
+											},
+											"response": [
+												{
+													"name": "Lista completa de mascotas de una especie y raza específica",
+													"originalRequest": {
+														"method": "GET",
+														"header": [
+															{
+																"key": "Accept",
+																"value": "application/json"
+															}
+														],
+														"url": {
+															"raw": "http://localhost:8080/mascotas/filtrar/:especie/:raza",
+															"protocol": "http",
+															"host": [
+																"localhost"
+															],
+															"port": "8080",
+															"path": [
+																"mascotas",
+																"filtrar",
+																":especie",
+																":raza"
+															],
+															"variable": [
+																{
+																	"key": "especie"
+																},
+																{
+																	"key": "raza"
+																}
+															]
+														}
+													},
+													"status": "OK",
+													"code": 200,
+													"_postman_previewlanguage": "json",
+													"header": [
+														{
+															"key": "Content-Type",
+															"value": "application/json"
+														}
+													],
+													"cookie": [],
+													"body": "[\n  {\n    \"id\": 1,\n    \"nombre\": \"Rocco\",\n    \"especie\": \"Perro\",\n    \"raza\": \"Sharpei\",\n    \"color\": \"Beige\",\n    \"id_duenio\": 1\n  },\n  {\n    \"id\": 1,\n    \"nombre\": \"Rocco\",\n    \"especie\": \"Perro\",\n    \"raza\": \"Sharpei\",\n    \"color\": \"Beige\",\n    \"id_duenio\": 1\n  }\n]"
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "eliminar",
+					"item": [
+						{
+							"name": "Eliminar una mascota por su ID",
+							"request": {
+								"method": "DELETE",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/mascotas/eliminar?id=8383",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"mascotas",
+										"eliminar"
+									],
+									"query": [
+										{
+											"key": "id",
+											"value": "8383",
+											"description": "(Required) ID de la mascota"
+										}
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Mascota eliminada",
+									"originalRequest": {
+										"method": "DELETE",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json"
+											}
+										],
+										"url": {
+											"raw": "http://localhost:8080/mascotas/eliminar?id=8383",
+											"protocol": "http",
+											"host": [
+												"localhost"
+											],
+											"port": "8080",
+											"path": [
+												"mascotas",
+												"eliminar"
+											],
+											"query": [
+												{
+													"key": "id",
+													"value": "8383",
+													"description": "(Required) ID de la mascota"
+												}
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"id\": 1,\n  \"nombre\": \"Rocco\",\n  \"especie\": \"Perro\",\n  \"raza\": \"Sharpei\",\n  \"color\": \"Beige\",\n  \"id_duenio\": 1\n}"
+								},
+								{
+									"name": "Mascota no encontrada",
+									"originalRequest": {
+										"method": "DELETE",
+										"header": [],
+										"url": {
+											"raw": "{{baseUrl}}/mascotas/eliminar?id=8383",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"mascotas",
+												"eliminar"
+											],
+											"query": [
+												{
+													"key": "id",
+													"value": "8383",
+													"description": "(Required) ID de la mascota"
+												}
+											]
+										}
+									},
+									"status": "Not Found",
+									"code": 404,
+									"_postman_previewlanguage": "text",
+									"header": [],
+									"cookie": [],
+									"body": null
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "Obtener todas las mascotas",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/mascotas",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"mascotas"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Lista completa de mascotas",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "http://localhost:8080/mascotas",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8080",
+									"path": [
+										"mascotas"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "[\n  {\n    \"id\": 1,\n    \"nombre\": \"Rocco\",\n    \"especie\": \"Perro\",\n    \"raza\": \"Sharpei\",\n    \"color\": \"Beige\",\n    \"id_duenio\": 1\n  },\n  {\n    \"id\": 1,\n    \"nombre\": \"Rocco\",\n    \"especie\": \"Perro\",\n    \"raza\": \"Sharpei\",\n    \"color\": \"Beige\",\n    \"id_duenio\": 1\n  }\n]"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "dueños",
+			"item": [
+				{
+					"name": "editar",
+					"item": [
+						{
+							"name": "Editar un dueño",
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									},
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"id\": 1,\n  \"dni\": \"12345678\",\n  \"nombre\": \"Juan\",\n  \"apellido\": \"Perez\",\n  \"celular\": \"2983567896\"\n}",
+									"options": {
+										"raw": {
+											"headerFamily": "json",
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/dueños/editar",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"dueños",
+										"editar"
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Dueño actualizado",
+									"originalRequest": {
+										"method": "PUT",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "Accept",
+												"value": "application/json"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"id\": 1,\n  \"dni\": \"12345678\",\n  \"nombre\": \"Juan\",\n  \"apellido\": \"Perez\",\n  \"celular\": \"2983567896\"\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/dueños/editar",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"dueños",
+												"editar"
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"id\": 1,\n  \"dni\": \"12345678\",\n  \"nombre\": \"Juan\",\n  \"apellido\": \"Perez\",\n  \"celular\": \"2983567896\"\n}"
+								},
+								{
+									"name": "Dueño no encontrado",
+									"originalRequest": {
+										"method": "PUT",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"id\": 1,\n  \"dni\": \"12345678\",\n  \"nombre\": \"Juan\",\n  \"apellido\": \"Perez\",\n  \"celular\": \"2983567896\"\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/dueños/editar",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"dueños",
+												"editar"
+											]
+										}
+									},
+									"status": "Not Found",
+									"code": 404,
+									"_postman_previewlanguage": "text",
+									"header": [],
+									"cookie": [],
+									"body": null
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "crear",
+					"item": [
+						{
+							"name": "Crear un nuevo dueño",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									},
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"id\": 1,\n  \"dni\": \"12345678\",\n  \"nombre\": \"Juan\",\n  \"apellido\": \"Perez\",\n  \"celular\": \"2983567896\"\n}",
+									"options": {
+										"raw": {
+											"headerFamily": "json",
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/dueños/crear",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"dueños",
+										"crear"
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Dueño creado correctamente",
+									"originalRequest": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "Accept",
+												"value": "application/json"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"id\": 1,\n  \"dni\": \"12345678\",\n  \"nombre\": \"Juan\",\n  \"apellido\": \"Perez\",\n  \"celular\": \"2983567896\"\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/dueños/crear",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"dueños",
+												"crear"
+											]
+										}
+									},
+									"status": "Created",
+									"code": 201,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"id\": 1,\n  \"dni\": \"12345678\",\n  \"nombre\": \"Juan\",\n  \"apellido\": \"Perez\",\n  \"celular\": \"2983567896\"\n}"
+								},
+								{
+									"name": "Error interno del servidor",
+									"originalRequest": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"id\": 1,\n  \"dni\": \"12345678\",\n  \"nombre\": \"Juan\",\n  \"apellido\": \"Perez\",\n  \"celular\": \"2983567896\"\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/dueños/crear",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"dueños",
+												"crear"
+											]
+										}
+									},
+									"status": "Internal Server Error",
+									"code": 500,
+									"_postman_previewlanguage": "text",
+									"header": [],
+									"cookie": [],
+									"body": null
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "eliminar",
+					"item": [
+						{
+							"name": "Eliminar un dueño por su ID",
+							"request": {
+								"method": "DELETE",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/dueños/eliminar?id=8383",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"dueños",
+										"eliminar"
+									],
+									"query": [
+										{
+											"key": "id",
+											"value": "8383",
+											"description": "(Required) ID del dueño"
+										}
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Dueño eliminado",
+									"originalRequest": {
+										"method": "DELETE",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/dueños/eliminar?id=8383",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"dueños",
+												"eliminar"
+											],
+											"query": [
+												{
+													"key": "id",
+													"value": "8383",
+													"description": "(Required) ID del dueño"
+												}
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"id\": 1,\n  \"dni\": \"12345678\",\n  \"nombre\": \"Juan\",\n  \"apellido\": \"Perez\",\n  \"celular\": \"2983567896\"\n}"
+								},
+								{
+									"name": "Dueño no encontrado",
+									"originalRequest": {
+										"method": "DELETE",
+										"header": [],
+										"url": {
+											"raw": "{{baseUrl}}/dueños/eliminar?id=8383",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"dueños",
+												"eliminar"
+											],
+											"query": [
+												{
+													"key": "id",
+													"value": "8383",
+													"description": "(Required) ID del dueño"
+												}
+											]
+										}
+									},
+									"status": "Not Found",
+									"code": 404,
+									"_postman_previewlanguage": "text",
+									"header": [],
+									"cookie": [],
+									"body": null
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "Obtener todos los dueños",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/dueños",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"dueños"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Lista completa de dueños",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/dueños",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"dueños"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "[\n  {\n    \"id\": 1,\n    \"dni\": \"12345678\",\n    \"nombre\": \"Juan\",\n    \"apellido\": \"Perez\",\n    \"celular\": \"2983567896\"\n  },\n  {\n    \"id\": 1,\n    \"dni\": \"12345678\",\n    \"nombre\": \"Juan\",\n    \"apellido\": \"Perez\",\n    \"celular\": \"2983567896\"\n  }\n]"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "mascotas_con_dueño",
+			"item": [
+				{
+					"name": "Obtener información de las mascotas y sus dueños",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/mascotas_con_dueño",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"mascotas_con_dueño"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Lista completa de mascotas con sus dueños",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/mascotas_con_dueño",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"mascotas_con_dueño"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "[\n  {\n    \"nombre_mascota\": \"Rocco\",\n    \"especie\": \"Perro\",\n    \"raza\": \"Sharpei\",\n    \"nombre_duenio\": \"Juan\",\n    \"apellido_duenio\": \"Perez\"\n  },\n  {\n    \"nombre_mascota\": \"Rocco\",\n    \"especie\": \"Perro\",\n    \"raza\": \"Sharpei\",\n    \"nombre_duenio\": \"Juan\",\n    \"apellido_duenio\": \"Perez\"\n  }\n]"
+						}
+					]
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://localhost:8080"
+		}
+	]
+}
